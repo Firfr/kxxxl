@@ -1,0 +1,11 @@
+# 排除所有文件和目录
+*
+
+!index.html
+!jm.jpg
+!logo.jpg
+!kaixinlian.jpg
+
+!audio/
+!bitmap/
+!js/
